@@ -14,6 +14,17 @@
 | 输入法 | 百度输入法定制版 V2.2 玻璃键帽、浪纹和原创按键音的本机复现流程。[输入法](<coloros-findn-v01/输入法深海-v01/README.md>) |
 | 控制中心图标 | 深海 SVG 图稿，以及适用已验收 Find N 固件的 Root 覆盖模块源码。[图稿](<coloros-findn-v01/控制中心/深海图稿-v01/README.md>) · [覆盖包](<coloros-findn-v01/控制中心/覆盖包-v01/README.md>) |
 
+## OPPO / vivo 通用图标包
+
+深海蓝釉通用版 v0.1 为支持第三方 APK 图标包的原生桌面提供五档显示密度资源和合并后的应用入口映射。安装、应用和切回系统图标均无需 Root 或 ADB。
+
+- **vivo X300 Ultra / OriginOS 7**。安装 APK 后，长按桌面空白处，进入「变形器」→「图标风格」，选择「大肥鱼深海 · 通用」。
+- **OPPO Find N / ColorOS 14**。安装 APK 后，长按桌面空白处，进入「图标」，选择「大肥鱼深海 · 通用」并应用。
+
+通用版可与下文的深海、浅海专版共存。其他机型及系统版本需提供第三方 APK 图标包入口，个别应用若保留原图标，可按本机包名和启动 Activity 补映射。
+
+[直接下载通用 APK](https://github.com/linkyplus-sys/bigfish-findn-theme/releases/download/universal-icons-v0.1/bigfish-oppo-vivo-deep-universal-v0.1.apk) · [安装详情、重新映射与 SHA-256](https://github.com/linkyplus-sys/bigfish-findn-theme/releases/tag/universal-icons-v0.1)
+
 ## 直接安装图标包
 
 只想更换桌面图标，下载任意一个 APK，安装后在 ColorOS 桌面应用即可。这个流程无需 Root、ADB 或其他主题模块。
